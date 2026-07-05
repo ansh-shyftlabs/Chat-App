@@ -1,4 +1,4 @@
-# Continuum Chat App
+# Chat App
 
 A full-stack AI chat application built with **Continuum** (agent runtime) and a modern React frontend.
 
